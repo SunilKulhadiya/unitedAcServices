@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "211432319152",
+    "project_id": "unitedacservices-3bbfa",
+    "storage_bucket": "unitedacservices-3bbfa.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:211432319152:android:5b0fbf4213aa02cad57375",
+        "android_client_info": {
+          "package_name": "com.websutility.acservice"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBTmoUJ6_Aw5MMTg5mbKUCArPjijuPuZqc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
